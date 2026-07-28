@@ -1,61 +1,185 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <title>Document</title>
-</head>
-<body>
-   <div class="container">
-  <header>
-    <h2><a href="home.html"><i class="ion-plane"></i> SqikClean</a></h2>
-    <nav>
-      <ul>
-        <li>
-          <a href="home.html" title="Home">Home</a>
-        </li>
-        <li>
-          <a href="home.html" title="About">About us</a>
-        </li>
-        <li>
-            <a href="login.html" title="Contact">Contact us</a>
-          </li>
-        <li> 
-          <a class="btn" href="login.html" title="Register / Log In">Log In</a>
-        </li>
-      </ul>
-    </nav>
-  </header>
-  <div class="cover">
-    <h1>Go green Go clean!</h1>
-    <form  class="flex-form">
-      <label for="from">
-        <i class="ion-location"></i>
-      </label>
-      <input type="search" placeholder="search for available cleaning dates">
-      <input type="submit" value="search">
-    </form>
-    <section id="request-quote" class="py-5 request-quote bg-lightblue">
-      <div class="container-fluid container-fluid-max">
-        <div class="row justify-content-center">
-          <div class="col-12 col-md-auto py-3 text-center">
-            <h2 class="mb-0 text-red">Ready to book for cleaning?</h2>
-            <p class="mb-0 h4 text-red font-weight-normal">Get in touch today!</p>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Sqikclean connects you with trusted cleaning services and flexible booking dates."
+    />
+    <link rel="stylesheet" href="theme.css" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Sqikclean | Home</title>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html">Sqikclean</a>
+      <nav aria-label="Primary">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html" aria-current="page">Home</a></li>
+          <li><a class="nav-link" href="home.html">About</a></li>
+          <li><a class="nav-link" href="home.html#contact">Contact</a></li>
+          <li><a class="btn" href="login.html">Log In</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <div class="container">
+      <main class="page-shell home-layout">
+        <section class="cover glass-panel">
+          <p class="eyebrow">Trusted by homes and businesses</p>
+          <h1>Go green, go clean.</h1>
+          <p class="cover-lead">
+            Premium cleaning services with real-time availability, vetted professionals, and
+            transparent plans that fit your schedule.
+          </p>
+          <form class="flex-form">
+            <label class="sr-only" for="service-search">Search dates</label>
+            <input
+              id="service-search"
+              type="search"
+              placeholder="Search for available cleaning dates"
+              aria-label="Search for available cleaning dates"
+            />
+            <input type="submit" value="Search" />
+          </form>
+          <div class="hero-actions">
+            <a class="btn" href="login.html">Book now</a>
+            <a class="btn btn-secondary" href="home.html">Explore services</a>
           </div>
-          <div class="col-12 col-md-auto d-flex justify-content-center align-items-center">
-            <a class="btn bg-red text-white font-weight-bold" href="" role="button">
-              REQUEST A CALL
-              <i class="ml-1 fas fa-hand-point-right"></i>
-            </a>
+        </section>
+
+        <section class="stats-grid">
+          <article class="glass-card">
+            <h2 class="stat-value">1,200+</h2>
+            <p class="stat-label">Monthly cleanings completed</p>
+          </article>
+          <article class="glass-card">
+            <h2 class="stat-value">98%</h2>
+            <p class="stat-label">Customer satisfaction score</p>
+          </article>
+          <article class="glass-card">
+            <h2 class="stat-value">24/7</h2>
+            <p class="stat-label">Booking and support availability</p>
+          </article>
+          <article class="glass-card">
+            <h2 class="stat-value">4.9/5</h2>
+            <p class="stat-label">Average verified rating</p>
+          </article>
+        </section>
+
+        <section class="content-section">
+          <div class="section-heading">
+            <p class="eyebrow">Why choose Sqikclean</p>
+            <h2 class="section-title">Modern cleaning experience from start to finish</h2>
           </div>
-        </div>
-      </div>
-    </section>
-  </div>
- 
-  </div>
-  
-</body>
+          <div class="feature-grid">
+            <article class="glass-card">
+              <h3>Reliable professionals</h3>
+              <p>Background-checked experts with structured quality checklists on every visit.</p>
+            </article>
+            <article class="glass-card">
+              <h3>Eco-first products</h3>
+              <p>Low-toxicity cleaning supplies that are safer for children, pets, and surfaces.</p>
+            </article>
+            <article class="glass-card">
+              <h3>Flexible schedules</h3>
+              <p>One-time, weekly, bi-weekly, and monthly plans with easy rescheduling.</p>
+            </article>
+            <article class="glass-card">
+              <h3>Transparent pricing</h3>
+              <p>Clear service tiers and no hidden fees when you confirm your booking window.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="content-section">
+          <div class="section-heading">
+            <p class="eyebrow">How it works</p>
+            <h2 class="section-title">Three simple steps</h2>
+          </div>
+          <div class="steps-grid">
+            <article class="glass-card step-card">
+              <span class="step-index">01</span>
+              <h3>Choose your plan</h3>
+              <p>Select cleaning type, date, and property details in less than two minutes.</p>
+            </article>
+            <article class="glass-card step-card">
+              <span class="step-index">02</span>
+              <h3>Confirm your booking</h3>
+              <p>Review transparent pricing and confirm instantly with account access.</p>
+            </article>
+            <article class="glass-card step-card">
+              <span class="step-index">03</span>
+              <h3>Enjoy your clean space</h3>
+              <p>Our team arrives on time and follows your customized cleaning checklist.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="content-section">
+          <div class="section-heading">
+            <p class="eyebrow">Customer feedback</p>
+            <h2 class="section-title">What clients say</h2>
+          </div>
+          <div class="testimonial-grid">
+            <article class="glass-card testimonial-card">
+              <p>
+                "Booking was quick and the team was punctual. The apartment looked brand new after
+                the deep clean."
+              </p>
+              <span>- Melissa C.</span>
+            </article>
+            <article class="glass-card testimonial-card">
+              <p>
+                "We use Sqikclean weekly for our office. Consistent quality, clear communication,
+                and zero hassle."
+              </p>
+              <span>- J. Simz, Office Manager</span>
+            </article>
+            <article class="glass-card testimonial-card">
+              <p>
+                "The schedule flexibility is amazing. I can adjust appointments fast from my account
+                dashboard."
+              </p>
+              <span>- Natalia J.</span>
+            </article>
+          </div>
+        </section>
+
+        <section class="content-section faq-section">
+          <div class="section-heading">
+            <p class="eyebrow">FAQ</p>
+            <h2 class="section-title">Common questions</h2>
+          </div>
+          <div class="faq-grid">
+            <article class="glass-card">
+              <h3>Do I need to be home during cleaning?</h3>
+              <p>No. Many customers provide secure access instructions during booking.</p>
+            </article>
+            <article class="glass-card">
+              <h3>Can I request specific areas?</h3>
+              <p>Yes, custom notes let you prioritize rooms and surfaces before each visit.</p>
+            </article>
+            <article class="glass-card">
+              <h3>What if I need to reschedule?</h3>
+              <p>You can update your booking from your account, subject to notice windows.</p>
+            </article>
+          </div>
+        </section>
+
+        <section id="request-quote" class="request-quote glass-panel">
+          <div class="quote-row">
+            <div class="quote-text">
+              <h2 class="quote-title">Ready to book a cleaning?</h2>
+              <p class="quote-copy">Get in touch today and reserve your preferred schedule.</p>
+            </div>
+            <div class="quote-action">
+              <a class="btn" href="login.html" role="button">Request a call</a>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
 </html>

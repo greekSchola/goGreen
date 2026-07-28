@@ -1,0 +1,67 @@
+{
+  "name": "gogreen",
+  "version": "1.0.0",
+  "description": "Static marketing site for Sqikclean with modern quality tooling.",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "clean": "node scripts/clean.mjs",
+    "format": "prettier --write \"**/*.{html,css,js,mjs,json,md,yml,yaml}\"",
+    "format:check": "prettier --check \"**/*.{html,css,js,mjs,json,md,yml,yaml}\"",
+    "lint": "npm run lint:html && npm run lint:css && npm run lint:js",
+    "lint:html": "htmlhint \"*.html\"",
+    "lint:css": "stylelint \"*.css\"",
+    "lint:js": "eslint \"src/js/**/*.js\" \"tests/**/*.js\" \"scripts/**/*.mjs\"",
+    "prepare": "simple-git-hooks",
+    "start": "node scripts/serve.mjs",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage"
+  },
+  "keywords": [
+    "static-site",
+    "frontend",
+    "html",
+    "css",
+    "quality-tooling"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@vitest/coverage-v8": "^4.1.10",
+    "eslint": "^10.8.0",
+    "globals": "^17.8.0",
+    "htmlhint": "^1.9.2",
+    "lint-staged": "^16.2.3",
+    "jsdom": "^29.1.1",
+    "lint-staged": "^16.4.0",
+    "prettier": "^3.9.6",
+    "simple-git-hooks": "^2.13.1",
+    "stylelint": "^17.14.1",
+    "simple-git-hooks": "^2.13.1",
+    "stylelint-config-standard": "^40.0.0",
+    "vitest": "^4.1.10"
+  },
+  "simple-git-hooks": {
+    "pre-commit": "npx lint-staged"
+  },
+  "lint-staged": {
+    "*.{html,css,js,mjs,json,md,yml,yaml}": [
+      "prettier --write"
+    ],
+    "*.css": [
+      "stylelint --fix"
+    ],
+    "*.html": [
+      "htmlhint"
+    ],
+    "*.{js,mjs}": [
+      "eslint --fix"
+    ]
+  }
+}
