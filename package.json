@@ -34,7 +34,7 @@
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@vitest/coverage-v8": "^4.1.10",
-    "eslint": "^10.8.0",
+    "eslint": "^10.9.0",
     "globals": "^17.8.0",
     "htmlhint": "^1.9.2",
     "lint-staged": "^16.2.3",
